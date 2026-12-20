@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238 44" width="238" height="44" role="img" aria-label="What the models show" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="236" height="42" rx="21" fill="#ffffff" stroke="#1d7a5f" stroke-width="1.6"/>
+<text x="24" y="28" font-size="15" fill="#1d7a5f" font-weight="600" text-anchor="start" >What the models show</text>
+<path d="M208,16 L216,22 L208,28" fill="none" stroke="#1d7a5f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></path>
+</svg>

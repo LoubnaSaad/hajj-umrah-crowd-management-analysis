@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 168" width="1000" height="168" role="img" aria-label="Workflow: exploration followed by three prediction tasks" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<g>
+<rect x="20.0" y="22" width="219.0" height="122" rx="12" fill="#ffffff" stroke="#e3e6eb" stroke-width="1.4"/>
+<circle cx="42.0" cy="46" r="11" fill="#e6f4ee"/><text x="42.0" y="50.5" font-size="12" fill="#1d7a5f" font-weight="700" text-anchor="middle" >1</text>
+<text x="129.5" y="88" font-size="15" fill="#1b1f27" font-weight="700" text-anchor="middle" >Explore</text>
+<text x="129.5" y="112" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >charts · tables</text>
+<text x="129.5" y="128" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >correlation</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0017;1" dur="0.601s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 12;0 0" keyTimes="0;0.0017;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="0.601s" begin="0s" fill="freeze"/></g>
+<g><line x1="243.0" y1="83.0" x2="261.0" y2="83.0" stroke="#1d7a5f" stroke-width="2" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.1s" repeatCount="indefinite"/></line><polygon points="261.0,78.0 268.0,83.0 261.0,88.0" fill="#1d7a5f"/><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3333;1" dur="0.600s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0" keyTimes="0;0.3333;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="0.600s" begin="0s" fill="freeze"/></g>
+<g>
+<rect x="267.0" y="22" width="219.0" height="122" rx="12" fill="#ffffff" stroke="#e3e6eb" stroke-width="1.4"/>
+<circle cx="289.0" cy="46" r="11" fill="#e6f4ee"/><text x="289.0" y="50.5" font-size="12" fill="#1d7a5f" font-weight="700" text-anchor="middle" >2</text>
+<text x="376.5" y="88" font-size="15" fill="#1b1f27" font-weight="700" text-anchor="middle" >Task 1</text>
+<text x="376.5" y="112" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >fatigue</text>
+<text x="376.5" y="128" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >logistic regression</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2941;1" dur="0.850s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 12;0 0" keyTimes="0;0.2941;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="0.850s" begin="0s" fill="freeze"/></g>
+<g><line x1="490.0" y1="83.0" x2="508.0" y2="83.0" stroke="#1d7a5f" stroke-width="2" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.1s" repeatCount="indefinite"/></line><polygon points="508.0,78.0 515.0,83.0 508.0,88.0" fill="#1d7a5f"/><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5294;1" dur="0.850s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0" keyTimes="0;0.5294;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="0.850s" begin="0s" fill="freeze"/></g>
+<g>
+<rect x="514.0" y="22" width="219.0" height="122" rx="12" fill="#ffffff" stroke="#e3e6eb" stroke-width="1.4"/>
+<circle cx="536.0" cy="46" r="11" fill="#e6f4ee"/><text x="536.0" y="50.5" font-size="12" fill="#1d7a5f" font-weight="700" text-anchor="middle" >3</text>
+<text x="623.5" y="88" font-size="15" fill="#1b1f27" font-weight="700" text-anchor="middle" >Task 2</text>
+<text x="623.5" y="112" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >satisfaction</text>
+<text x="623.5" y="128" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >KNN</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4545;1" dur="1.100s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 12;0 0" keyTimes="0;0.4545;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="1.100s" begin="0s" fill="freeze"/></g>
+<g><line x1="737.0" y1="83.0" x2="755.0" y2="83.0" stroke="#1d7a5f" stroke-width="2" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.1s" repeatCount="indefinite"/></line><polygon points="755.0,78.0 762.0,83.0 755.0,88.0" fill="#1d7a5f"/><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6364;1" dur="1.100s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0" keyTimes="0;0.6364;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="1.100s" begin="0s" fill="freeze"/></g>
+<g>
+<rect x="761.0" y="22" width="219.0" height="122" rx="12" fill="#ffffff" stroke="#e3e6eb" stroke-width="1.4"/>
+<circle cx="783.0" cy="46" r="11" fill="#e6f4ee"/><text x="783.0" y="50.5" font-size="12" fill="#1d7a5f" font-weight="700" text-anchor="middle" >4</text>
+<text x="870.5" y="88" font-size="15" fill="#1b1f27" font-weight="700" text-anchor="middle" >Task 3</text>
+<text x="870.5" y="112" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >health condition</text>
+<text x="870.5" y="128" font-size="12" fill="#5b6472" font-weight="400" text-anchor="middle" >KNN</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5556;1" dur="1.350s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 12;0 12;0 0" keyTimes="0;0.5556;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="1.350s" begin="0s" fill="freeze"/></g>
+</svg>

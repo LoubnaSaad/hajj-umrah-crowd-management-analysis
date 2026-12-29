@@ -4,6 +4,8 @@
 
 **During Hajj and Umrah, which crowd, weather and logistics conditions go with pilgrim fatigue, satisfaction and health, and how well can they be predicted?**
 
+**Skills:** logistic regression, KNN classification, model evaluation (AIC, ROC), R
+
 ---
 
 ## Approach
